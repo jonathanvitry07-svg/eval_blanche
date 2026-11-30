@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Ma première évaluation</title>
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <ul class="nav-list">
+                <li><a href="#accueil">Accueil</a></li>
+                <li><a href="#about">À propos</a></li>
+                <li><a href="#galerie">Mes réalisations</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+        <h1>Ma première évaluation</h1>
+    </header>
+
+    <!--Partie à insérer dans index.html section "contact"-->
+    <form>
+        <fieldset>
+          <legend>Coordonnées</legend>
+                <label for="nom">Nom  :</label>
+                <input type="text" id="nom" name="nom" placeholder="Ex:Doe" required />
+
+                <label for="prenom">Prénom :</label>
+                <input type="text" id="prenom" name="prenom" placeholder="Ex:john" required />
+
+                <label for="email">Email :</label>
+                <input type="email" id="email" name="email" placeholder="Ex:johndoe@gmail.com" required />
+
+                <label for="telephone">Téléphone :</label>
+                <input type="tel" pattern="[0-9]{10}" id="telephone" name="telephone" placeholder="Ex:0123456789" required />
+
+                <button type="submit">Envoyer</button>
+        </fieldset>
+
+        <fieldset>
+          <legend>Réservation</legend>
+                <label for="date">Date :</label>
+            <input type="date" id="date" name="date" required />
+
+            <label for="heure">Heure :</label>
+            <input type="time" id="heure" name="heure" min="09:00" max="18:00" required />
+
+            <label for="personnes">Nombre de personnes :</label>    
+            <input type="number" id="personnes" name="personnes" min="1" max="10" required />
+
+            <button type="submit">Envoyer</button>
+        </fieldset>
+    </form>
+
+    <footer id="main-footer">
+        <address class="contact-info">
+          <a href="www.webzine.re">Webzine le site</a><br>
+          <a href="mailto:webzine@contact.com">Contactez-nous par mail</a>
+          <p>Ou, nous écrire par courrier à :<br><br> Webzine<br> 123, rue des créateurs<br> 00000 Webzine City</p> 
+        </address>
+
+        <ul>
+          <li><a href="#">Mentions légales</a></li>
+          <li><a href="#">Plan du site</a></li>
+          <li><a href="#"><abbr title="Conditions Générales d'Utilisation">CGU</abbr></a></li>
+        </ul>
+
+        <small class="copyright-text">© 2026 - Tous droits réservé</small>
+    </footer>
+</body>
+</html>
