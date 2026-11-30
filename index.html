@@ -7,28 +7,35 @@
     <title>Ma première évaluation</title>
 </head>
 <body>
-    <header>
+    <header id="main-header">
         <nav class="navbar">
             <ul class="nav-list">
-                <li><a href="#accueil">Accueil</a></li>
-                <li><a href="#about">À propos</a></li>
-                <li><a href="#galerie">Mes réalisations</a></li>
-                <li><a href="#contact">Contact</a></li>
+                <li class="nav-item"><a href="#accueil">Accueil</a></li>
+                <li class="nav-item"><a href="#about">À propos</a></li>
+                <li class="nav-item"><a href="#galerie">Mes réalisations</a></li>
+                <li class="nav-item"><a href="#contact">Contact</a></li>
             </ul>
         </nav>
         <h1>Ma première évaluation</h1>
     </header>
 
     <main id="main-content">
+
         <!--Insertion de la page a_propos.html-->
         <section id="about">
-            <h2>À propos</h2>
+            <h2>Présentation et découverte</h2>
             <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Nihil qui veritatis odio ad sed! Aliquam nesciunt dolorem in totam id!</p>
+            <video class="promo-video" controls>
+                <source src="video/promo.mp4" type="video/mp4">
+                <track src="videos/sous-titres.vtt" kind="subtitles" label="Français">
+            </video>
         </section>
 
         <!--Insertion de la page galerie.html-->
         <section id="galerie">
             <h2>Mes réalisations</h2>
+            <article class="photo">
+                <h3>Quelques photos..</h3>
                 <figure>
                     <img class="post-thumbnail" src="../eval_blanche/image/biche.webp" alt="une biche">
                     <figcaption>Une biche en pleine fôret</figcaption>
@@ -53,11 +60,12 @@
                     <img class="post-thumbnail" src="../eval_blanche/image/plage.webp" alt="une plage de france ">
                     <figcaption>Une belle plage</figcaption>
                 </figure>
+            </article>
         </section>
 
         <!--Insertion de la page contact.html-->
         <section id="contact">
-            <h2>Contactez-moi pour parler de votre projet</h2>
+            <h2>Contactez-nous pour parler de votre projet</h2>
                 <form>
                     <fieldset>
                         <legend>Coordonnées</legend>
@@ -73,6 +81,9 @@
 
                             <label for="telephone">Téléphone :</label>
                             <input type="tel" pattern="[0-9]{10}" id="telephone" name="telephone" placeholder="Ex:0123456789" required />
+
+                            <label for="message">Votre Message</label>
+                            <textarea id="message" name="message" rows="8" maxlength="500"></textarea>
 
                             <button type="submit">Envoyer</button>
                     </fieldset>
