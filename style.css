@@ -3,3 +3,131 @@
     margin: 0;
     padding: 0;
 }
+
+body{
+    font-family: Arial, sans-serif;
+    line-height: 1.5;
+    background-image: url(../eval_blanche/image/appa.jpg);
+    background-repeat: no-repeat; /* pour que l'image soit appliquée une fois en arrière plan*/
+    background-size: cover;
+    color: black;
+    min-height: 100vh;
+    display: grid;
+    grid-template-rows: auto 1fr auto;
+}
+
+img, video{
+    max-width: 100%; /* largeur maximum que l'image occupe sur la page*/
+    height: auto;
+}
+
+h2{
+    text-align: center;
+    margin: 2%;
+}
+
+#main-header{
+    background-color: #eb6613;
+    color: #fdf0d5;
+    padding: 20px 40px;
+    display: grid;
+    grid-template-columns: auto auto 1fr;
+    align-items: end;
+    gap: 20px; /* distance entre les items*/
+}
+.navbar{
+    justify-self: end;
+}
+
+.nav-list {
+    display: grid;
+    grid-auto-flow: column;
+    gap: 20px;
+    list-style: none;
+}
+
+.nav-item a{
+    text-decoration: none; /* enlève le surlignage d'origine*/
+    color: inherit;
+    padding: 8px 12px;
+    align-items: end;
+}
+
+.nav-item a:hover{
+    background: #1f2933;
+}
+
+#main-content{
+   max-width: 1200px;
+   width: 100%;
+   margin: 0 auto;
+   padding: 30px 20px; 
+   display: grid;
+   gap: 40px;
+}
+
+#about p{
+    text-align: center; /* pour aligner le texte uniquement sur le paragraphe de "about*/
+}
+
+.promo-video{
+   width: 100%;
+   margin: 0 auto;
+   padding: 30px 20px; 
+   display: grid;
+   gap: 40px;
+}
+ 
+
+.photo{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr; /* 3 colonnes de mêmes largeur*/
+    gap: 10px;
+    justify-items: self-start;
+    transition: transform 0.4s ease, filter 0.4s ease;
+}
+
+/* effet sur les photos au survol de la souris*/
+#galerie img:hover{
+    overflow: hidden;
+    transition: transform 0.4s ease, filter 0.4s ease;
+    transform: scale(1.08);
+    filter: brightness(1.1);
+}
+
+#main-footer{
+    background-color: #eb6613;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    grid-template-areas: 
+    "contact liens"
+    "copyright copyright";
+    padding: 30px 40px;
+    gap: 20px;
+    align-items: center;
+}
+
+.contact-info{
+    grid-area: contact;
+}
+
+#main-footer ul{
+    grid-area: liens;
+    list-style: none;
+    display: grid;
+    grid-auto-flow: column;
+    gap: 20px;
+    justify-self: end;
+}
+
+#main-footer a{
+    color: #043260;
+}
+
+
+.copyright-text{
+    grid-area: copyright;
+    text-align: center;
+    padding-top: 15px;
+    border-top: 1px solid rgba(255, 255, 255, 0.2);
+}
